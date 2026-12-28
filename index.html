@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechVerse Studio | Design e desenvolvimento de produtos digitais</title>
+  <meta name="description"
+    content="Estúdio de UX/UI e desenvolvimento. Criamos sites e produtos digitais sob medida, da pesquisa ao lançamento." />
+  <meta name="theme-color" content="#0b0b0f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="TechVerse Studio" />
+  <meta property="og:title" content="TechVerse Studio | Design e desenvolvimento de produtos digitais" />
+  <meta property="og:description"
+    content="Sites e produtos digitais sob medida, da pesquisa ao lançamento." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <div class="preloader" data-anim="preloader" aria-hidden="true">
+    <span class="preloader__count" data-anim="preloader-count">0</span>
+  </div>
+
+  <div class="cursor" data-anim="cursor" aria-hidden="true"></div>
+
+  <header class="header" data-anim="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="TechVerse Studio, voltar ao início"><img src="assets/logo.svg" alt="" width="30" height="30" />TECHVERSE</a>
+
+      <nav class="nav" data-anim="nav">
+        <a href="#servicos" class="nav__link">Serviços</a>
+        <a href="#projetos" class="nav__link">Projetos</a>
+        <a href="#processo" class="nav__link">Processo</a>
+        <a href="#compromissos" class="nav__link">Compromissos</a>
+      </nav>
+
+      <a href="#contato" class="btn btn--small">Fale conosco</a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio" data-section="hero">
+      <div class="hero__background" aria-hidden="true">
+        <canvas class="hero__canvas"></canvas>
+      </div>
+
+      <div class="container hero__content">
+        <h1 class="hero__title" data-anim="hero-title">
+          <span class="line"><span>Criamos produtos</span></span>
+          <span class="line"><span>digitais que</span></span>
+          <span class="line"><span>transformam <em>negócios.</em></span></span>
+        </h1>
+
+        <p class="hero__text" data-anim="hero-text">
+          Unimos UX, interface e desenvolvimento para transformar ideias complexas em
+          experiências simples, bonitas e fáceis de usar.
+        </p>
+
+        <div class="hero__actions" data-anim="hero-actions">
+          <a href="#projetos" class="btn btn--primary btn--arrow">
+            <span class="btn-label">Ver projetos</span>
+            <span class="btn-effect"><img src="assets/seta.svg" alt="" /></span>
+          </a>
+          <a href="#processo" class="btn btn--ghost">Como trabalhamos →</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" data-anim="scroll-indicator">
+        <span>Explore</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="marquee" data-section="marquee">
+      <p class="marquee__label">Do conceito ao código</p>
+      <div class="marquee__track" data-anim="marquee">
+        <div class="marquee__group">
+          <span>Pesquisa de UX</span><span>UI Design</span><span>Protótipos</span><span>Design Systems</span>
+          <span>Sites institucionais</span><span>Landing pages</span><span>Front-end</span><span>Motion design</span>
+        </div>
+        <div class="marquee__group" aria-hidden="true">
+          <span>Pesquisa de UX</span><span>UI Design</span><span>Protótipos</span><span>Design Systems</span>
+          <span>Sites institucionais</span><span>Landing pages</span><span>Front-end</span><span>Motion design</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" data-section="about">
+      <div class="container">
+        <span class="section__tag">( Sobre )</span>
+        <p class="about__text" data-anim="reveal-text">
+          Um bom site vai muito além da estética. Ele une design, tecnologia e estratégia para transformar ideias em
+          experiências intuitivas, funcionais e marcantes. Criamos produtos que aproximam marcas e pessoas, fortalecem
+          negócios e fazem cada interação valer a pena.
+        </p>
+      </div>
+    </section>
+
+    <section class="services section" id="servicos" data-section="services">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">( 01 — Serviços )</span>
+          <h2 class="section__title" data-anim="title">Tudo o que seu produto precisa</h2>
+        </div>
+
+        <div class="cards" data-anim="cards">
+          <article class="card" data-anim="card">
+            <div class="card__icon">◎</div>
+            <h3>Pesquisa de UX</h3>
+            <p>Entrevistas, testes de usabilidade e mapas de jornada para decidir com base em evidências, não em achismos.</p>
+          </article>
+          <article class="card" data-anim="card">
+            <div class="card__icon">◇</div>
+            <h3>UI Design</h3>
+            <p>Interfaces claras, acessíveis e com identidade própria, do wireframe ao protótipo navegável.</p>
+          </article>
+          <article class="card" data-anim="card">
+            <div class="card__icon">▤</div>
+            <h3>Design Systems</h3>
+            <p>Componentes, padrões e documentação que mantêm o produto consistente enquanto ele cresce.</p>
+          </article>
+          <article class="card" data-anim="card">
+            <div class="card__icon">⌘</div>
+            <h3>Desenvolvimento</h3>
+            <p>Sites rápidos e responsivos, com cuidado em cada detalhe de interação e animação.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="h-scroll" id="projetos" data-section="projects">
+      <div class="container h-scroll__head">
+        <span class="section__tag">( 02 — Projetos )</span>
+        <h2 class="section__title" data-anim="title">Projetos conceituais</h2>
+        <p class="h-scroll__text">Estudos autorais que mostram como pensamos interface, marca e interação.</p>
+      </div>
+
+      <div class="h-scroll__track" data-anim="h-track">
+        <article class="project" data-anim="project">
+          <div class="project__media" style="--c1:#7c5cff; --c2:#00d4ff;"></div>
+          <div class="project__info">
+            <span>Fintech · Conceito</span>
+            <h3>Nimbus Bank</h3>
+          </div>
+        </article>
+        <article class="project" data-anim="project">
+          <div class="project__media" style="--c1:#ff6b6b; --c2:#ffd93d;"></div>
+          <div class="project__info">
+            <span>Saúde · Conceito</span>
+            <h3>Vita Care</h3>
+          </div>
+        </article>
+        <article class="project" data-anim="project">
+          <div class="project__media" style="--c1:#00c896; --c2:#0077ff;"></div>
+          <div class="project__info">
+            <span>Mobilidade · Conceito</span>
+            <h3>Rota App</h3>
+          </div>
+        </article>
+        <article class="project" data-anim="project">
+          <div class="project__media" style="--c1:#f72585; --c2:#7209b7;"></div>
+          <div class="project__info">
+            <span>E-commerce · Conceito</span>
+            <h3>Moda Lab</h3>
+          </div>
+        </article>
+        <article class="project" data-anim="project">
+          <div class="project__media" style="--c1:#ff9f1c; --c2:#ff3c38;"></div>
+          <div class="project__info">
+            <span>SaaS · Conceito</span>
+            <h3>Flowdesk</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="stats section" data-section="stats">
+      <div class="container stats__grid">
+        <div class="stat">
+          <span class="stat__number" data-anim="counter" data-value="100">100</span><span class="stat__suffix">%</span>
+          <p>Sob medida para cada projeto</p>
+        </div>
+        <div class="stat">
+          <span class="stat__number" data-anim="counter" data-value="4">4</span><span class="stat__suffix">etapas</span>
+          <p>Da descoberta à entrega</p>
+        </div>
+        <div class="stat">
+          <span class="stat__number" data-anim="counter" data-value="3">3</span><span class="stat__suffix">frentes</span>
+          <p>Pesquisa, design e desenvolvimento</p>
+        </div>
+        <div class="stat">
+          <span class="stat__number" data-anim="counter" data-value="60">60</span><span class="stat__suffix">fps</span>
+          <p>Nossa meta em cada animação</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section" id="processo" data-section="process">
+      <div class="container process__grid">
+        <div class="process__intro">
+          <span class="section__tag">( 03 — Processo )</span>
+          <h2 class="section__title" data-anim="title">Da ideia ao lançamento</h2>
+          <p>Um caminho claro e colaborativo. Você acompanha, opina e aprova cada etapa.</p>
+        </div>
+
+        <div class="process__steps">
+          <div class="process__line"><span class="process__progress" data-anim="process-progress"></span></div>
+
+          <div class="step" data-anim="step">
+            <span class="step__num">01</span>
+            <h3>Descoberta</h3>
+            <p>Mergulhamos no seu negócio, no seu público e no mercado para entender o problema certo.</p>
+          </div>
+          <div class="step" data-anim="step">
+            <span class="step__num">02</span>
+            <h3>Definição</h3>
+            <p>Organizamos conteúdo, fluxos e wireframes, e testamos o caminho antes de investir no visual.</p>
+          </div>
+          <div class="step" data-anim="step">
+            <span class="step__num">03</span>
+            <h3>Design</h3>
+            <p>Criamos a interface final, protótipos interativos e um design system documentado.</p>
+          </div>
+          <div class="step" data-anim="step">
+            <span class="step__num">04</span>
+            <h3>Entrega</h3>
+            <p>Desenvolvemos, testamos e publicamos, com acompanhamento após o lançamento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="compromissos" data-section="testimonials">
+      <div class="container">
+        <span class="section__tag">( 04 — Compromissos )</span>
+
+        <div class="testimonials__slider" data-anim="slider" aria-live="polite">
+          <article class="testimonial is-active" data-anim="slide">
+            <p>Você sabe o que está sendo feito, por que está sendo feito e qual é o próximo passo.</p>
+            <footer><strong>Transparência</strong> · Comunicação direta do início ao fim</footer>
+          </article>
+          <article class="testimonial" data-anim="slide">
+            <p>Cada escolha de design precisa ter um motivo. Se não ajuda quem usa, não entra no projeto.</p>
+            <footer><strong>Propósito</strong> · Decisões guiadas pelo usuário</footer>
+          </article>
+          <article class="testimonial" data-anim="slide">
+            <p>Um produto bonito também precisa ser rápido, acessível e fácil de manter.</p>
+            <footer><strong>Qualidade</strong> · Cuidado que vai além do visual</footer>
+          </article>
+        </div>
+
+        <div class="testimonials__controls">
+          <button class="slider-btn" data-slider="prev" aria-label="Anterior">←</button>
+          <span class="testimonials__count"><span data-slider="current">01</span> / 03</span>
+          <button class="slider-btn" data-slider="next" aria-label="Próximo">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta section" id="contato" data-section="cta">
+      <div class="container cta__inner">
+        <h2 class="cta__title" data-anim="cta-title">Vamos tirar sua ideia do <em>papel?</em></h2>
+        <a href="mailto:ola@techverse.studio" class="btn btn--primary btn--large">
+          Iniciar projeto
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" data-section="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#inicio" class="logo" aria-label="TechVerse Studio, voltar ao início"><img src="assets/logo.svg" alt="" width="30" height="30" />TECHVERSE</a>
+        <p class="footer__text">Design e desenvolvimento de produtos digitais<br />São Paulo · Remoto</p>
+      </div>
+      <div class="footer__col">
+        <h4>Navegação</h4>
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#processo">Processo</a>
+        <a href="#compromissos">Compromissos</a>
+      </div>
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <a href="mailto:ola@techverse.studio">ola@techverse.studio</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> TechVerse Studio</span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollToPlugin.min.js"></script>
+
+  <script defer src="js/main.js"></script>
+  <script defer src="js/hero.js"></script>
+  <script defer src="js/animations.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <mask id="a" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <path fill="#fff" d="M0 0h64v64H0z"/>
+      <circle cx="40" cy="40" r="17" fill="none" stroke="#000" stroke-width="12" clip-path="url(#top)"/>
+    </mask>
+    <mask id="b" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <path fill="#fff" d="M0 0h64v64H0z"/>
+      <circle cx="24" cy="24" r="17" fill="none" stroke="#000" stroke-width="12" clip-path="url(#bottom)"/>
+    </mask>
+    <clipPath id="top"><path d="M0 0h64v64z"/></clipPath>
+    <clipPath id="bottom"><path d="M0 0v64h64z"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#0b0b0f"/>
+  <g transform="translate(6.4 6.4) scale(.8)">
+  <g fill="none" stroke-width="7">
+    <circle cx="24" cy="24" r="17" stroke="#f4f4f6" mask="url(#a)"/>
+    <circle cx="40" cy="40" r="17" stroke="#7c5cff" mask="url(#b)"/>
+  </g>
+  </g>
+</svg>
